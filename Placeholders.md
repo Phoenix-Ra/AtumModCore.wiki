@@ -39,7 +39,7 @@ Example:
                 ()-> playerData.getGang()
         ).register();
  
-The second argument is the pattern. I.e. %player_level%  %player_rank%  %player_gang%
+The second parameter is the pattern. I.e. %player_level%  %player_rank%  %player_gang%
 
 
 ## Injectable
