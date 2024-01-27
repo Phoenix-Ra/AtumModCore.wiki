@@ -8,6 +8,6 @@
 
 [Network Manager](https://github.com/Phoenix-Ra/AtumModCore/wiki/Network-manager)
 
-[Display Feature](https://github.com/Phoenix-Ra/AtumModCore/wiki/Display-feature)
+[Display Feature](https://github.com/Phoenix-Ra/AtumModCore/wiki/Display-Feature)
 
 [Miscellaneous](https://github.com/Phoenix-Ra/AtumModCore/wiki/Miscellaneous)
