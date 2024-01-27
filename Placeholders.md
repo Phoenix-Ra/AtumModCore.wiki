@@ -1,6 +1,7 @@
 This library has its own placeholders feature,
 allowing you to conveniently replace text blocks with data.
 
+The pattern it uses is the following: %{placeholderId}_{args}%
 
 ## Structure
 
