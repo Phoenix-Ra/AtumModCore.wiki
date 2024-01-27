@@ -8,6 +8,10 @@ The placeholders are divided into 2 types:
 1) Registrable, i.e. global
 2) Injectable, i.e. local
 
+There is the PlaceholderManager, which is used to save the global placeholders
+and format the text.
+
+
 ## Registrable
 
 The Registrable placeholders are the ones which are
