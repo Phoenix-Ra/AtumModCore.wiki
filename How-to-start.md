@@ -17,41 +17,42 @@ If you wont do that, some features may not work correctly.
 
 For example:
 
-` 
-    `@Mod.EventHandler`
-    `public void construct(FMLConstructionEvent event) {`
-        `notifyModServices(event);`
-    `}`
 
-    `@Mod.EventHandler`
-    `public void preInit(FMLPreInitializationEvent event) {`
-        `notifyModServices(event);`
-    `}`
+    @Mod.EventHandler
+    public void construct(FMLConstructionEvent event) {
+        notifyModServices(event);
+    }
 
-    `@Mod.EventHandler`
-    `public void init(FMLInitializationEvent event) {`
-        `notifyModServices(event);`
-    `}`
+    @Mod.EventHandler
+    public void preInit(FMLPreInitializationEvent event) {
+        notifyModServices(event);
+    }
 
-    `@Mod.EventHandler`
-    `public void postInit(FMLPostInitializationEvent event) {`
-        `notifyModServices(event);`
-    `}`
+    @Mod.EventHandler
+    public void init(FMLInitializationEvent event) {
+        notifyModServices(event);
+    }
 
-    `@Mod.EventHandler`
-    `public void loadComplete(FMLLoadCompleteEvent event) {`
-        `notifyModServices(event);`
-    `}`
+    @Mod.EventHandler
+    public void postInit(FMLPostInitializationEvent event) {
+        notifyModServices(event);
+    }
 
-    `@Mod.EventHandler`
-    `public void serverStarting(FMLServerStartingEvent event) {`
-        `notifyModServices(event);`
-    `}`
+    @Mod.EventHandler
+    public void loadComplete(FMLLoadCompleteEvent event) {
+        notifyModServices(event);
+    }
 
-    `@Mod.EventHandler`
-    `public void serverStarted(FMLServerStartedEvent event) {`
-        `notifyModServices(event);`
-    `}`
+    @Mod.EventHandler
+    public void serverStarting(FMLServerStartingEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void serverStarted(FMLServerStartedEvent event) {
+        notifyModServices(event);
+    }
+
 
 
 
