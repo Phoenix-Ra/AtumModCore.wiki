@@ -29,5 +29,58 @@ No worries, it has been renamed to a more meaningful name - getSubsection()
 
 
 
-## Advanced
+## Config Categories
+
+
+Besides the single config files, you can create Configuration categories.
+
+In a nutshell it is just the folder with configs and the configuration category contains & manages them
+
+
+How to use it:
+
+
+getConfigManager().addConfigCategory(ConfigCategory object)
+
+ConfigCategory is an abstract class that has couple of important
+methods to implement.
+
+Example:
+
+
+      getConfigManager().addConfigCategory(new ConfigCategory(
+                this,
+                ConfigType.JSON,
+                "display",
+                "display",
+                true) {
+            private List<String> elements = new ArrayList<>();
+            @Override
+            protected void clear() {
+                elements.forEach(it->getDisplayManager().getElementRegistry().unregisterTemplate(it));
+            }
+            @Override
+            protected void acceptConfig(@NotNull String id, @NotNull Config config) {
+                getAtumMod().getLogger().info("Loading display element with id " + id);
+                if(getDisplayManager().getElementRegistry().getElementTemplate(id) != null) {
+                    getAtumMod().getLogger().warn("Display element with id " + id + 
+                            " already added or is a default element!");
+                    return;
+                }
+
+                DisplayElement element = getDisplayManager().getElementRegistry()
+                        .compileCanvasTemplate(id,config);
+                if (element != null) {
+                    getDisplayManager().getElementRegistry().registerTemplate(id, element);
+                    elements.add(id);
+                }
+            }
+        });
+
+
+
+As you can see, here we use the config object
+to load the display template and on clear remove all loaded elements
+
+
 
