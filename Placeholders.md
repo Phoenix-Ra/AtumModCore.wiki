@@ -9,13 +9,13 @@ The placeholders are divided into 2 types:
 1) Registrable, i.e. global
 2) Injectable, i.e. local
 
-There is the PlaceholderManager, which is used to save the global placeholders
+There is the [PlaceholderManager](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/placeholders/PlaceholderManager.java), which is used to save the global placeholders
 and format the text.
 
 
 ## Registrable
 
-The Registrable placeholders are the ones which are
+The [Registrable placeholders](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/placeholders/RegistrablePlaceholder.java) are the ones which are
 automatically used in every text which you try to format.
 
 To register it you need to:
@@ -45,11 +45,11 @@ The second parameter is the pattern. I.e. %player_level%  %player_rank%  %player
 
 ## Injectable
 
-It is the placeholder which is applied only if it is in a PlaceholderContext.
+It is the placeholder which is applied only if it is in a [PlaceholderContext](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/placeholders/context/PlaceholderContext.java).
 
-The PlaceholderContext contains the InjectablePlaceholderList objects.
+The PlaceholderContext contains the [InjectablePlaceholderList](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/placeholders/InjectablePlaceholderList.java) objects.
 
-InjectablePlaceholderList contains the Injectable placeholders.
+InjectablePlaceholderList contains the [Injectable placeholders](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/placeholders/InjectablePlaceholder.java).
 
 It is made this way, to be able to implement the InjectablePlaceholderList to the classes
 which might be beneficial to support injectable placeholders.
