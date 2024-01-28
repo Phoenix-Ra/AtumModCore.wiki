@@ -3,8 +3,8 @@ Here you will find the information how to take advantage of using the AtumCore c
 
 As you have probably already noticed the library has its own Config class, with more methods to use
 
-## Basics
-How to create new config file?
+## Create config file
+To create a config file you can use the following method:
 
 AtumAPI.getInstance().createLoadableConfig()
 
@@ -15,17 +15,26 @@ AtumAPI.getInstance().createLoadableConfig()
 It is automatically added to the ConfigManager of the AtumMod instance.
 
 
-How to save&reload configs?
+## Save and Reload config file
 
 Use ConfigManager in AtumMod
 
 ![image](https://github.com/Phoenix-Ra/AtumModCore/assets/53151806/c30c37f2-8b59-4742-8304-28b28e6654fb)
 
+The parameter is the config file name without extension
 
 
-Hey! Where the Config#getConfigurationSection method?!
+## How to work with Config object
 
-No worries, it has been renamed to a more meaningful name - getSubsection()
+It is pretty similar to the ConfigurationSection class from bukkit API.
+
+But, unlike bukkit's class, Config has more methods to use that are quite useful for development.
+
+Also, some methods are renamed. For example the method getConfigurationSection() has been renamed to getSubsection(), bcz I didnt like the large name of the bukkit method.
+
+
+# Config Methods
+
 
 
 
