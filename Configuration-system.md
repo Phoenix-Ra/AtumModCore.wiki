@@ -1,9 +1,10 @@
+##Basics
+
 Here you will find the information how to take advantage of using the AtumCore configuration api
 
 
 As you have probably already noticed the library has its own Config class, with more methods to use
-
-## Create config file
+### Create config file
 To create a config file you can use the following method:
 
 AtumAPI.getInstance().createLoadableConfig()
@@ -15,7 +16,7 @@ AtumAPI.getInstance().createLoadableConfig()
 It is automatically added to the ConfigManager of the AtumMod instance.
 
 
-## Save and Reload config file
+### Save and Reload config file
 
 Use ConfigManager in AtumMod
 
