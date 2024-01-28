@@ -1,4 +1,4 @@
-## Basics
+# Basics
 
 Here you will find the information how to take advantage of using the AtumCore configuration api
 
@@ -27,7 +27,7 @@ Use ConfigManager in AtumMod
 The parameter is the config file name without extension
 
 
-## How to work with Config object
+# How to work with Config object
 
 [Config class](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/config/Config.java) is pretty similar to the ConfigurationSection class from bukkit API.
 
@@ -155,7 +155,7 @@ For example, most of the "get" methods are overloaded with "getOrNull", "getList
 
 I highly suggest you to check it out :)
 
-## Config Categories
+# Config Categories
 
 
 Besides the single config files, you can create Configuration categories.
