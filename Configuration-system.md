@@ -155,6 +155,34 @@ For example, most of the "get" methods are overloaded with "getOrNull", "getList
 
 I highly suggest you to check it out :)
 
+### Usage Examples
+
+1. Iterate through all the values
+
+        List<String> names = new ArrayList<>();
+        for(String key : config.getKeys(false)){
+            names.add(config.getString(key));
+        }
+
+2. Inject placeholders in config and then format
+
+        config.injectPlaceholders(
+                new StaticPlaceholder("name",()->"TEST"),
+                new StaticPlaceholder("points", ()->"12")
+        );
+        
+        List<String> names = new ArrayList<>();
+        for(String key : config.getKeys(false)){
+            names.add(config.getFormattedString(key));
+        }
+
+3. Get value from subsection
+
+        String helloValue = getString("subsection.helloValue");
+        //or
+        String helloValue = getSubsection("subsection").getString("helloValue");
+
+
 # Config Categories
 
 
