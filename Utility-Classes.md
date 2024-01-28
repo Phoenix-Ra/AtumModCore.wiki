@@ -240,6 +240,7 @@ Major methods
                           int width, int height,
                           boolean fixRatio)
 
+
      * Get the minecraft scale factor.
      * <p>If the guiScale and window size wasn't changed</p>
      * <p>the method will return the cached value</p>
