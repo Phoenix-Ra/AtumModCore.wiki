@@ -97,8 +97,9 @@ It is a mandatory for every mod that uses this lib, to add the following methods
 Otherwise the mod features won't properly work.
 
 
-To add new Mod service:
-make the class you want to make the service implement AtumModService class.
+**To add new Mod service:**
+
+make the class implement AtumModService class.
 
 Then, in class constructor use **AtumMod#provideModService(service object)**
 
