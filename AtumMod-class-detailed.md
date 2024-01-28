@@ -1,4 +1,4 @@
-Lets dig dipper into the main class.
+Lets dig dipper into the [Main Class](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/AtumMod.java).
 
 ## Methods:
 
