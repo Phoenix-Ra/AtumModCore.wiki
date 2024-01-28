@@ -189,7 +189,7 @@ I highly suggest you to check it out :)
         
         getAtumMod().getConfigManager().saveConfig("configName");
         //or
-        ((LoadableConfig)config).save();
+        ((LoadableConfig)config).save(); //it will work only if you are using the parent config, not its subsection, and which is created from file
 
 
 # Config Categories
