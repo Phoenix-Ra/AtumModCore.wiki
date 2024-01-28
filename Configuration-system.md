@@ -183,6 +183,15 @@ I highly suggest you to check it out :)
         String helloValue = getSubsection("subsection").getString("helloValue");
 
 
+4. Save the value to config file
+
+        config.set("test", 1);
+        
+        getAtumMod().getConfigManager().saveConfig("configName");
+        //or
+        ((LoadableConfig)config).save();
+
+
 # Config Categories
 
 
