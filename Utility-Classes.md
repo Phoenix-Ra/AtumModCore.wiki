@@ -248,3 +248,23 @@ Major methods
      * @return The scale factor
      *
      int getScaleFactor()
+
+
+# Extra
+These are used in specific cases and more rarely.
+
+### Objects
+
+The replacement of Java 8 same class. It has methods from newer Java versions.
+
+If you are annoyed for not having methods like requireNonNullElse and requireNonNullElseGet then this class is for you
+
+
+### Player Utils
+
+Currently, it has only the methods to work with the skin texture, so, u can bind the player's skin texture or save.
+
+### File Utils
+
+Helps to work with zip files. The most useful method there in my opinion is getAllPathsInResourceFolder() which can help to get all files in a resource folder
+
