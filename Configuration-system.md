@@ -3,7 +3,9 @@
 Here you will find the information how to take advantage of using the AtumCore configuration api
 
 
-As you have probably already noticed the library has its own Config class, with more methods to use
+As you have probably already noticed the library has its own Config class, with more methods to use.
+
+There are currently 2 Config Types supported: JSON, YAML, and Upcoming TOML
 ### Create config file
 To create a config file you can use the following method:
 
@@ -34,7 +36,7 @@ But, unlike bukkit's class, Config has more methods to use that are quite useful
 Also, some methods are renamed. For example the method getConfigurationSection() has been renamed to getSubsection(), bcz I didnt like the large name of the bukkit method.
 
 
-### Config Methods
+### Major Config Methods
 
      * Set an object in config
      * <p></p>
@@ -53,6 +55,105 @@ Also, some methods are renamed. For example the method getConfigurationSection()
      * @return The object or null if not found.
      *
      Object get(@NotNull String path)
+
+
+     * Get if the config contains a specified path
+     *
+     * @param path The path to check.
+     * @return true if contains
+     *
+     boolean hasPath(@NotNull String path)
+
+
+     * Get config keys.
+     *
+     * @param deep If keys from subsections should be added to that list as well
+     * @return A list of the keys.
+     *
+     List<String> getKeys(boolean deep)
+
+
+     * Get the config type
+     *
+     * @return The config type
+     *
+     ConfigType getType()
+
+
+     * Get the mod that owns this config
+     *
+     * @return The mod instance.
+     *
+     AtumMod getAtumMod()
+
+
+     * Get the AtumConfig subsection
+     * <p></p>
+     * Works the same way as FileConfiguration#getConfigurationSection
+     *
+     * @param path  The path.
+     * @return The config, or empty {@link Config} if not found.
+     *
+     Config getSubsection(@NotNull String path)
+
+
+     * Get the int
+     *
+     * @param path The path.
+     * @return The int or 0 if not found.
+     *
+     int getInt(@NotNull String path)
+
+
+     * Get the double
+     *
+     * @param path The path.
+     * @return The double or 0 if not found.
+     *
+     double getDouble(@NotNull String path)
+
+
+     * Get the boolean
+     *
+     * @param path The path.
+     * @return The boolean or false if not found.
+     *
+     boolean getBool(@NotNull String path)
+
+
+     * Get the string
+     *
+     * @param path The path.
+     * @return The string or empty string if not found.
+     *
+     String getString(@NotNull String path)
+
+
+     * Get the formatted string
+     * <p></p>
+     * The string will be formatted
+     * with colors and global placeholders
+     *
+     * @param path The path.
+     * @return The formatted string or empty string if not found.
+     *
+     String getFormattedString(@NotNull String path)
+
+
+     * Get the evaluated expression
+     * from string
+     *
+     * @param path The path.
+     * @return The evaluated value.
+     *
+     double getEvaluated(@NotNull String path)
+
+
+There are much more methods that can help you in development.
+
+For example, most of the "get" methods are overloaded with "getOrNull", "getList", "getListOrNull".
+
+I highly suggest you to check it out :)
 
 ## Config Categories
 
