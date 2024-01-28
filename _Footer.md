@@ -11,3 +11,5 @@
 [Display Feature](https://github.com/Phoenix-Ra/AtumModCore/wiki/Display-Feature)
 
 [Miscellaneous](https://github.com/Phoenix-Ra/AtumModCore/wiki/Miscellaneous)
+
+[Utility Classes](https://github.com/Phoenix-Ra/AtumModCore/wiki/Utility-Classes)
