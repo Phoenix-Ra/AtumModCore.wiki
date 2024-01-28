@@ -27,7 +27,7 @@ The parameter is the config file name without extension
 
 ## How to work with Config object
 
-It is pretty similar to the ConfigurationSection class from bukkit API.
+[Config class](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/config/Config.java) is pretty similar to the ConfigurationSection class from bukkit API.
 
 But, unlike bukkit's class, Config has more methods to use that are quite useful for development.
 
