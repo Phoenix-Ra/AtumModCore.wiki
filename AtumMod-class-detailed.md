@@ -51,7 +51,7 @@ It is used once, when the core mod(by default it is AtumModCore) is created**
 
 A mod service is the feature allowing you to
 use the FMLEvents outside the AtumMod class without
-creating a mess in a main class with many themod calls.
+creating a mess in a main class with many method calls.
 
 Additionally, it helps to control the lifecycle of the service.
 
