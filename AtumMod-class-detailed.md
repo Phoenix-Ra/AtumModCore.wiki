@@ -99,9 +99,9 @@ Otherwise the mod features won't properly work.
 
 **To add new Mod service:**
 
-make the class implement AtumModService class.
+- Ьake the class implement AtumModService class.
 
-Then, in class constructor use **AtumMod#provideModService(service object)**
+- Then, in class constructor use **AtumMod#provideModService(service object)**
 
 
 If you need to, you can remove the service or even clear all of them.
