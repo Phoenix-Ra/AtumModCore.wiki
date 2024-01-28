@@ -36,8 +36,23 @@ Also, some methods are renamed. For example the method getConfigurationSection()
 
 ### Config Methods
 
-still writing it...
+     * Set an object in config
+     * <p></p>
+     * Set null to remove the config section
+     * <p></p>
+     * You can also set a Config object, so it will be a subsection
+     *
+     * @param path The path.
+     * @param obj  The object.
+     void set(@NotNull String path, @Nullable Object obj)
 
+
+     * Get an object in config
+     *
+     * @param path The path.
+     * @return The object or null if not found.
+     *
+     Object get(@NotNull String path)
 
 ## Config Categories
 
