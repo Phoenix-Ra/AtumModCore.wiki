@@ -55,6 +55,58 @@ creating a mess in a main class with many themod calls.
 
 Additionally, it helps to control the lifecycle of the service.
 
+It is a mandatory for every mod that uses this lib, to add the following methods to the main class:
 
+
+    @Mod.EventHandler
+    public void construct(FMLConstructionEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void preInit(FMLPreInitializationEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void init(FMLInitializationEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void postInit(FMLPostInitializationEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void loadComplete(FMLLoadCompleteEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void serverStarting(FMLServerStartingEvent event) {
+        notifyModServices(event);
+    }
+
+    @Mod.EventHandler
+    public void serverStarted(FMLServerStartedEvent event) {
+        notifyModServices(event);
+    }
+
+
+Otherwise the mod features won't properly work.
+
+
+To add new Mod service:
+make the class you want to make the service implement AtumModService class.
+
+Then, in class constructor use **AtumMod#provideModService(service object)**
+
+
+If you need to, you can remove the service or even clear all of them.
+
+**AtumMod#removeModService(service object)**
+
+**AtumMod#clearAllModServices()**
 
 
