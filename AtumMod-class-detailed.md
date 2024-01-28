@@ -1,1 +1,53 @@
-d
+Lets dig dipper into the main class.
+
+## Methods:
+
+- getAPI()
+**It is the same as AtumAPI.getInstance(), just shorter**
+
+- getLogger()
+**the logger created for the mod, which I highly recommend to use instead System.out.print.**
+
+- getConfigManager()
+**Access the configs feature**
+
+- getDisplayManager()
+**Access the display feature**
+
+- getInputHandler()
+**Access the input handler, that is more covenient to work with than similar forge event**
+
+- getNetworkManager()
+**Access the network feature, that simplifies the work with the packets**
+
+- getDataFolder()
+**Returns the File class with the following path - /config/[mod-name]**
+
+- getName()
+**abstract method, that you have to implement. 
+Use the same value as you use in @Mod annotation of the main class**
+
+- getModID()
+**abstract method, that you have to implement. 
+Use the same value as you use in @Mod annotation of the main class**
+
+- getPackagePath()
+**abstract method, that you have to implement.
+Use the path that will contain all the classes of your mod, 
+for example for the atummodcore it is: "me.phoenixra.atumodcore"**
+
+- isDebugEnabled()
+**abstract method, that you have to implement.
+By default it is false. If you want to use special debug features and logs, enable it.
+What special debug features? It will be described in a different page**
+
+- createAPI()
+**This method can be ignored, unless you want to create your own implementation of AtumAPI and core atum mod.
+It is used once, when the core mod(by default it is AtumModCore) is created**
+
+
+
+## Mod services
+
+
+
