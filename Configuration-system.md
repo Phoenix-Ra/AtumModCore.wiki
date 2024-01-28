@@ -33,7 +33,7 @@ But, unlike bukkit's class, Config has more methods to use that are quite useful
 Also, some methods are renamed. For example the method getConfigurationSection() has been renamed to getSubsection(), bcz I didnt like the large name of the bukkit method.
 
 
-# Config Methods
+### Config Methods
 
 
 
