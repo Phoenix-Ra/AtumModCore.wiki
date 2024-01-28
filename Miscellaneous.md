@@ -14,7 +14,16 @@ You can find the list of tuple classes [here](https://github.com/Phoenix-Ra/Atum
 
 
 ## Registry
+[This feature](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/registry)
+can help you to work with data that needs to have an id and track when it is registered and when it is removed.
 
+It basically replaces the HashMap<> usage in that case
+
+**How to use it:**
+
+First you need to create the class implementing [Registrable](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/registry/Registrable.java).
+
+Then, where it is more convenient for you, add field with type [Registry](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/registry/Registry.java) < Generic of class you created earlier >
 
 
 ## Input
