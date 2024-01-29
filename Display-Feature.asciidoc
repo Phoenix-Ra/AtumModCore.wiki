@@ -126,11 +126,11 @@ The Element settings are setuped in a "settings" subsection
 - "outline": {"color": "RGB", "size": 3 }   //draws an outline around the element
 - FOR CANVAS: "elements": {  } 
 
-### ELement Image
+### Element Image
 
 ### Element Text
 
-### ELement Button
+### Element Button
 
 ### Element Progress Bar
 
