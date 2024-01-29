@@ -19,7 +19,9 @@ All the display element templates, trigger templates and actions(info about acti
 Templates for elements and triggers are just the created https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/elements[implementations] with no data or default data (if created from config).
 To actually give it some data, you have to get the clone of a template from DisplayManager and then use updateVariables(Config conf) method to apply data from config. After that an element can be used. 
 
-Important to mention that display feature DO NOT USE the minecraft scaleFactor and texture limitations, this feature is created to actually bypass all of that to create the best design for the projects. 
+Important to mention that display feature DO NOT USE the minecraft scaleFactor and texture size limitations, this feature is created to actually bypass all of that restrictions. But, because of that, I had to add something to control the change of resolution. So, I restricted the amount of resolutions aka window sizes players can use (you can find a setup of a resolution in game settings) and added the possibility to optimize the display element variables for the specific resolution.
+We will cover that deeper later
+
 ### First test
 
 Now, after understanding the structure, you can practice a little bit and make the simpliest gui screen.
