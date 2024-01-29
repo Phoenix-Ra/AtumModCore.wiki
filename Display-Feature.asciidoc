@@ -103,7 +103,7 @@ Tip: Once you made changes to config you can press Shift+S to reload the current
 If it doesnt work, change the debug state of the AtumMod to true
 
 
-# The List of default elements and their settings
+# The List of default elements and settings
 
 Here, you can find the list of the settings you can use.
 But before we move to that, one thing requires clarification.
