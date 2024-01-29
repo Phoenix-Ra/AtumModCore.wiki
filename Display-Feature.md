@@ -86,16 +86,18 @@ If it doesnt work, change the debug state of the AtumMod to true
 # The List of default elements and settings
 
 Here, you can find the list of the settings you can use.
-But before we move to that, one thing requires clarification.
+But before we move to that, phew things require clarification.
 
-There are the Base settings and Element settings.
+- There are the Base settings and Element settings.
 The difference between them is in what config section they can be setted up.
 
-The Base settings are setuped in root section of an element.
+- The Base settings are setuped in root section of an element.
 The Element settings are setuped in a "settings" subsection
 
-Besides looking for settings options here, alternatively you can find them by 
+- Besides looking for settings options here, alternatively you can find them by 
 looking at updateElementVariable() and updateBaseVariables() methods
+
+- Most of the settings support the placeholders.
 
 ### Base settings
  
@@ -152,9 +154,60 @@ Here we will cover the advanced features you may use.
 
 ### Display Actions
 
-### Display Data
+The [DisplayAction](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/actions/DisplayAction.java)
+is integral to the display feature. 
+It is primarily utilized within triggers and specialized elements
+like buttons to execute actions that influence elements, the client, or `DisplayData`.
+
+In most cases, you will be able to specify the list of actions:
+
+    {
+
+        "action-id1": "open_link@https://google.com",
+        "action-id2"....
+        ....
+    }
+
+So, the string you need to write has to be with the following pattern: "action_id@arguments"  OR if action do not require args, then just "action_id"
+
+You can test it out by creating the button element and specifying "actions-onPress" variable
+
+The list of default actions can be found [here](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/actions)
 
 ### Display Triggers
+The [DisplayTrigger](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/triggers/DisplayTrigger.java) functions as a listener for specific events or actions initiated by the player. Upon detecting a specified event, it executes a predefined list of `DisplayActions`
+
+
+It supports filters, which define what data has to be in a trigger to activate. These filters allow for precise control over when a `DisplayTrigger` should respond to an event and execute its associated actions.
+
+Example:
+
+    {
+    "template": "canvas",
+
+    "triggers": {
+
+        "notifySound": {
+          "template": "data_changed",
+          "filters": {
+            "data_id": "notification",
+            "change_type": "SET_TEMPORARY"
+          },
+          "actions": {
+            "1": "open_link#https://google.com"  //if filters match the data received on trigger performs this action
+          }
+        }
+
+    }
+
+    }
+It has to be added in a base settings of a canvas attached to a renderer.
+
+Right now there is only data_changed trigger available by default. I plan to add more in next updates.
+
+### Display Data
+
+The [DisplayData](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/data/DisplayData.java) is responsible for dynamically changing data that can be used in triggers and display elements. Also, the data can be used in config setup. For that, you need to write the following placeholder: "%data_{data_id}%".
 
 ### Resolution Optimizer
 
