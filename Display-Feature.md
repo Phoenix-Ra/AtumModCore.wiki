@@ -98,18 +98,24 @@ Besides looking for settings options here, alternatively you can find them by
 looking at updateElementVariable() and updateBaseVariables() methods
 
 ### Base settings
-
+ 
 - "template": "template-id-to-use"
-- "layer": "the-layer-to-use"   //More info https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/DisplayLayer.java[here]
-- "posX": 1
+- "layer": "the-layer-to-use"   //More info [here](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/DisplayLayer.java)
+- "posX": 1  
 - "posY": 1
 - "width": 100
 - "height": 100
-- "fixRatio": true/false //Affects on different screen sizes
-- "outline": {"color": "RGB", "size": 3 }   //draws an outline around the element
+- "fixRatio": true/false //Affects on different screen sizes  //optional,  default: false
+- "outline": {"color": "RGB", "size": 3 }   //draws an outline around the element  //optional
 - FOR CANVAS: "elements": {  } 
 
 ### Element Image
+- "image": "write-path-to-resource" OR "playerSkin" OR "heldItem"   //required
+- "color": "RGB"  //optional
+- "textureX": 0 OR the position in texture u want to draw  //optional
+- "textureY": 0 OR the position in texture u want to draw  //optional
+- "textureWidth": 0 OR the width of the part of texture u want to draw  //optional
+- "textureHeight": 0 OR the height of the part of texture u want to draw  //optional
 
 ### Element Text
 
