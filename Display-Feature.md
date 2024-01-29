@@ -300,7 +300,7 @@ The list of supported resolutions [here](https://github.com/Phoenix-Ra/AtumModCo
 So, you can change the position and sizes of elements, additionally, some element types support optimization of their variables.
 The ElementText is one of them. You can change its font type and size
 
-# How to code template in java
+# How to work with API
 
 
 ### Create elements
