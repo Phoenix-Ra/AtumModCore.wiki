@@ -28,7 +28,7 @@ Now, after understanding the structure, you can practice a little bit and make t
 
 
     {
-      "type": "canvas",
+      "template": "canvas",
       "config_version": 1,
       "layer": "MIDDLE",
       "elements": {
@@ -37,7 +37,7 @@ Now, after understanding the structure, you can practice a little bit and make t
             "image": "atumodcore:textures/test.png",
             "color": "#aaaaaa"
           },
-          "type": "image",
+          "template": "image",
           "layer": "BACKGROUND",
           "posX": 0,
           "posY": 0,
@@ -50,7 +50,7 @@ Now, after understanding the structure, you can practice a little bit and make t
             "text": "&bHELLO WORLD!",
             "font": "minecraft.otf"
           },
-          "type": "text",
+          "template": "text",
           "layer": "MIDDLE",
           "posX": 500,
           "posY": 350,
@@ -116,7 +116,7 @@ The Element settings are setuped in a "settings" subsection
 
 ### Base settings
 
-- "type": "template-id-to-use"
+- "template": "template-id-to-use"
 - "layer": "the-layer-to-use"   //More info https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/DisplayLayer.java[here]
 - "posX": 1
 - "posY": 1
