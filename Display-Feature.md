@@ -209,6 +209,36 @@ Right now there is only data_changed trigger available by default. I plan to add
 
 The [DisplayData](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/data/DisplayData.java) is responsible for dynamically changing data that can be used in triggers and display elements. Also, the data can be used in config setup. For that, you need to write the following placeholder: "%data_{data_id}%".
 
+The ways to set the data
+
+- Basic data   - it is the data which u just set and it stays untill changed/removed
+
+- Temporary data  - data with a lifetime. It can be also queued
+
+- Default data - it is used together with temporary, to set the data back to a default once temporary value has expired
+
+In config:
+
+    {
+      "template": "canvas",
+      "default_data": {
+        "your_data_id": "anything"
+      }
+
+    }
+
+- State of display element (enabled/disabled)  - the same as basic data, but it affects on the state of the elements. Basically, it is the following data pattern: "element_enabled${element_id}"
+
+
+You can change the data via the actions:
+- 'set_data'
+- 'set_multiple_data'
+- 'remove_data'
+- 'remove_multiple_data'
+- 'clear_data'
+
+[More info](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/actions/renderer)
+
 ### Resolution Optimizer
 
 
