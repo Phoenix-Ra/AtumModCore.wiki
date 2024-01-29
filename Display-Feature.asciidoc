@@ -114,6 +114,9 @@ The difference between them is in what config section they can be setted up.
 The Base settings are setuped in root section of an element.
 The Element settings are setuped in a "settings" subsection
 
+Besides looking for settings options here, alternatively you can find them by 
+looking at updateElementVariable() and updateBaseVariables() methods
+
 ### Base settings
 
 - "template": "template-id-to-use"
@@ -133,6 +136,8 @@ The Element settings are setuped in a "settings" subsection
 ### Element Button
 
 ### Element Progress Bar
+
+
 
 
 # Digging Deeper
