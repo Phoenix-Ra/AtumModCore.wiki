@@ -222,7 +222,7 @@ In config:
     {
       "template": "canvas",
       "default_data": {
-        "your_data_id": "anything"
+        "your_data_id": "anything"  //on canvas activated, will set this data value
       }
 
     }
@@ -240,7 +240,65 @@ You can change the data via the actions:
 [More info](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/actions/renderer)
 
 ### Resolution Optimizer
+It is a great tool to use if you want to optimize your canvas for different window sizes.
+Its usage is pretty simple:
 
+    {
+      "template": "canvas",
+      "elements": {
+        "progressBar_health": {
+          "settings": {
+            "color-filled": "#880808",
+            "color-empty": "#4c4c4c",
+            "progress-expression": "(%player_health%/%player_health_max%) * 100"
+
+          },
+          "outline":{
+            "color": "#000000",
+            "size": 1
+          },
+          "fixRatio": true,
+          "template": "progress_bar",
+          "layer": "MIDDLE",
+          "posX": 1620,
+          "posY": 35,
+          "width": 270,
+          "height": 19
+
+       }
+
+      },
+      "width": 1920,
+      "height": 1080,
+      "resolution_optimization": {
+        "RES_1024x728": {
+          "elements": {
+            "progressBar_health": {
+              "posX": 1520,
+              "posY": 45,
+              "width": 370,
+              "height": 27
+            }
+           }
+          }
+        "RES_1280x720": {
+          "elements": {
+            "progressBar_health": {
+              "posX": 1020,
+              "posY": 45,
+              "width": 370,
+              "height": 27
+            }
+          }
+        }
+           
+      }
+    }
+
+The list of supported resolutions [here](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/misc/DisplayResolution.java).
+
+So, you can change the position and sizes of elements, additionally, some element types support optimization of their variables.
+The ElementText is one of them. You can change its font type and size
 
 # How to code template in java
 
