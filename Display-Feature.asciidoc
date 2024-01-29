@@ -146,7 +146,7 @@ The Element settings are setuped in a "settings" subsection
 ### Resolution Optimizer
 
 
-# How to create template implementations in java
+# How to code template in java
 
 
 ### Create elements
