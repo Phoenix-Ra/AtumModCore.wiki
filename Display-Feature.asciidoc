@@ -135,3 +135,30 @@ The Element settings are setuped in a "settings" subsection
 ### Element Progress Bar
 
 
+# Digging Deeper
+
+### Display Actions
+
+### Display Data
+
+### Display Triggers
+
+### Resolution Optimizer
+
+
+# How to create template implementations in java
+
+
+### Create elements
+
+
+### Create actions
+
+
+### Create triggers
+
+
+
+
+
+
