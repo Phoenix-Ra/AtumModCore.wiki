@@ -148,6 +148,7 @@ Example for actions:
 
 
 # Digging Deeper
+Here we will cover the advanced features you may use.
 
 ### Display Actions
 
