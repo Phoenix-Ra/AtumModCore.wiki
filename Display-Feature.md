@@ -118,11 +118,32 @@ looking at updateElementVariable() and updateBaseVariables() methods
 - "textureHeight": 0 OR the height of the part of texture u want to draw  //optional
 
 ### Element Text
-
+- "font": "font path" //currently supported fonts [here](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-mod/src/main/resources/assets/atumodcore/fonts), I'll later update this to allow more options to choose from
+- "fontSize": integer value, default is 25
+- "text": "your_text_here"  //if you want to add colors, use minecraft color codes. Unfortunately, rgb colors not yet implemented here
 ### Element Button
+
+- "image": "write-path-to-resource"
+- "brightness": 1.0;1.0;1.0     - more number, brighter it will be   //kinda weird i know, it literally the color, from openGL, should be renamed
+- "brightness-onHover": 0.8.0.8,0.8
+- "brightness-onClick": 0.8.0.8,0.8
+- "textureX": 0 OR the position in texture u want to draw  //optional
+- "textureY": 0 OR the position in texture u want to draw  //optional
+- "textureWidth": 0 OR the width of the part of texture u want to draw  //optional
+- "textureHeight": 0 OR the height of the part of texture u want to draw  //optional
+- "actions-onPress"{ListOfActions}
+- "actions-onRelease"{ListOfActions}
+
+Example for actions:
+    "actions-onRelease": {
+          "1": "open_link@https://google.com"
+        }
 
 ### Element Progress Bar
 
+- "color-filled": "RGB"
+- "color-empty": "RGB"
+- "progress-expression": "your expression"  //Supports placeholders
 
 
 
