@@ -16,7 +16,7 @@ DisplayCanvas is the class that is also a DisplayElement and contains the list o
 
 All the display element templates, trigger templates and actions(info about actions further) are registered in https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/DisplayManager.java[DisplayManager]. This class also holds the link to the HUD canvas and all active canvases(attached to renderer). P.s. I think it will be changed from active canvases to renderers in future updates.
 
-Templates for elements and triggers are just the created https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/elements[implementations] with no data or default data.
+Templates for elements and triggers are just the created https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/elements[implementations] with no data or default data (if created from config).
 To actually give it some data, you have to get the clone of a template from DisplayManager and then use updateVariables(Config conf) method to apply data from config. After that an element can be used. 
 
 
