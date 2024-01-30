@@ -111,6 +111,7 @@ looking at updateElementVariable() and updateBaseVariables() methods
 - "outline": {"color": "RGB", "size": 3 }   //draws an outline around the element  //optional
 - FOR CANVAS: "elements": {  } 
 
+
 ### Element Image
 - "image": "write-path-to-resource"
 - "color": "RGB"  //optional
