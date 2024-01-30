@@ -55,7 +55,7 @@ creating a mess in a main class with many method calls.
 
 Additionally, it helps to control the lifecycle of the service.
 
-It is a mandatory for every mod that uses this lib, to add the following methods to the main class:
+It is a mandatory for every mod that uses AtumModCore, to add the following methods to the main class:
 
 
     @Mod.EventHandler
