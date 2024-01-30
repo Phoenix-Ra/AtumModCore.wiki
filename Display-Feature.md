@@ -303,14 +303,52 @@ The ElementText is one of them. You can change its font type and size
 
 # How to work with API
 
+Here I will only explain the behaviour of major methods and what you may use for a convenience.
 
-### Create elements
+I highly suggest you to check the [default implementations](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display) as good examples.
 
+**Both Display Elements and Display Triggers are automatically added to the EVENT_BUS of a forge.**
+
+## Create elements
+
+Once you created the class, you need to make it extend the BaseElement and add an annotation @RegisterDisplayElement with 'templateId' specified.
+
+The annotation says the DisplayManager to register this class as an element. It will be done during the FMLPreInitialization event.
+
+### About cloning and updating variables:
+If you have mutable objects in your class, then make a copy of them in onClone() method, to not to have issues with the same objects used in multiple
+element instances.
+
+For updateElementVariables you can obtain the data from Config, which is a 'settings' subsection in configuration.
+
+### Drawing
+
+for coordinates and width, heght use the methods getX(), getY(), getWidth(), getHeight().
+They are calculated each tick to ignore an annoying minecraft scaleFactor and match the resolution optimization.
+
+If you want to get original coordinates, which has been set in settings,  use: getOriginX(), getOriginY() etc.
+
+You can use RenderUtils to draw basic shapes with OpenGL
+
+### Resolution optimization
+
+If you want to make your variables optimizable for specific resolution in config, [check this](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/misc).
+Choose the class you need in 'variables' folder to match the type of your variable. Then, place it instead of the current variable type and add an annotation: @RegisterOptimizedVariable
+
+Thats it! You dont need to do anything more, the cloning and updating of variable will be done automatically
 
 ### Create actions
 
+Pretty similar to the way you work with elements, but only one method to implement.
+Dont forget to add an annotation: @RegisterDisplayAction
 
 ### Create triggers
+annotation: @RegisterDisplayTrigger
+class to use as a parent: BaseTrigger
+
+Cloning and updating variables is the same as for the elements
+
+For the filters, make sure to check the length of the arguments you've got
 
 
 
