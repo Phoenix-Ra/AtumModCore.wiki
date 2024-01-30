@@ -74,7 +74,7 @@ Don't forget to register the class where u put it in Forge EVENT_BUS:
     MinecraftForge.EVENT_BUS.register(this)
 
 Its ready to be tested!
-You should see the cute cat and text in main menu
+You should see the cute cat:)
 
 Now, I highly suggest you to play around the settings.
 
@@ -119,8 +119,13 @@ looking at updateElementVariable() and updateBaseVariables() methods
 - "textureWidth": 0 OR the width of the part of texture u want to draw  //optional
 - "textureHeight": 0 OR the height of the part of texture u want to draw  //optional
 
+### Element Fill
+- 'color': "RGB"
+- 'opacity': "value from 1.0 to 0"
+
+
 ### Element Text
-- "font": "font path" //currently supported fonts [here](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-mod/src/main/resources/assets/atumodcore/fonts), I'll later update this to allow more options to choose from
+- "font": "font path" //to add supported fonts you need to add them to ur resources with the same path as here [here](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-mod/src/main/resources/assets/atumodcore/fonts), I'll later update this to allow more options to choose from
 - "fontSize": integer value, default is 25
 - "text": "your_text_here"  //if you want to add colors, use minecraft color codes. Unfortunately, rgb colors not yet implemented here
 ### Element Button
