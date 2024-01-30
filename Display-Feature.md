@@ -112,7 +112,7 @@ looking at updateElementVariable() and updateBaseVariables() methods
 - FOR CANVAS: "elements": {  } 
 
 ### Element Image
-- "image": "write-path-to-resource" OR "playerSkin" OR "heldItem"   //required
+- "image": "write-path-to-resource"
 - "color": "RGB"  //optional
 - "textureX": 0 OR the position in texture u want to draw  //optional
 - "textureY": 0 OR the position in texture u want to draw  //optional
@@ -147,7 +147,7 @@ Example for actions:
 - "color-empty": "RGB"
 - "progress-expression": "your expression"  //Supports placeholders
 
-
+You can find all the elements with the description [here](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/elements)
 
 # Digging Deeper
 Here we will cover the advanced features you may use.
@@ -205,6 +205,7 @@ It has to be added in a base settings of a canvas attached to a renderer.
 
 Right now there is only data_changed trigger available by default. I plan to add more in next updates.
 
+The list of available triggers can be found [here](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-core/src/main/java/me/phoenixra/atumodcore/core/display/triggers)
 ### Display Data
 
 The [DisplayData](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/display/data/DisplayData.java) is responsible for dynamically changing data that can be used in triggers and display elements. Also, the data can be used in config setup. For that, you need to write the following placeholder: "%data_{data_id}%".
