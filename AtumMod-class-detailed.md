@@ -53,7 +53,7 @@ A mod service is the feature allowing you to
 use the FMLEvents outside the AtumMod class without
 creating a mess in a main class with many method calls.
 
-Additionally, it helps to control the lifecycle of the service.
+Additionally, it helps to control the lifecycle of the service and autamatically registers the service in forge EVENT_BUS
 
 It is a mandatory for every mod that uses AtumModCore, to add the following methods to the main class:
 
