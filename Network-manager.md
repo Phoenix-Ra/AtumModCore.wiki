@@ -50,7 +50,7 @@ Here you can learn extra methods to use, which are mostly attached to atummod fe
 
 ### Display network
 
-Currently, you can send [display events](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/network/NetworkManager.java#L71) to the server and catch them on a server with [event](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/events/network).
+Currently, you can send [display events](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/network/NetworkManager.java#L71) to the server and catch them on a server with [events](https://github.com/Phoenix-Ra/AtumModCore/tree/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/events/network).
 
 Also, you can [send actions](https://github.com/Phoenix-Ra/AtumModCore/blob/master/atumod-api/src/main/java/me/phoenixra/atumodcore/api/network/NetworkManager.java#L64) to perform on a client side.
 
