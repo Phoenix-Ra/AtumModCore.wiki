@@ -200,7 +200,7 @@ Example:
             "change_type": "SET_TEMPORARY"
           },
           "actions": {
-            "1": "open_link#https://google.com"  //if filters match the data received on trigger performs this action
+            "1": "open_link@https://google.com"  //if filters match the data received on trigger performs this action
           }
         }
 
